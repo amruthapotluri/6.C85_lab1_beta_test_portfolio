@@ -4,13 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
     <script src="../global.js" type="module"></script>
+    <script src="main.js" type="module"></script>
     <title>Amrutha Potluri: Meta</title>
 </head>
 <body>
     <header>
         <h1>Meta</h1>
     </header>
-    <p>This page includes stats about the code of this website. </p>
+
+    <label class="time-slider-container">
+        Show commits until:
+        <input type="range" min="0" max="100" value="100" id="commit-progress">
+        <time id="commit-time">Loading...</time>
+    </label>
+
+    <dl id="files" class="files"></dl>
+
+    <dl id="stats" class="stats"></dl>
+
+    <h2>Commits by time of day</h2>
+    <div id="chart"></div>
+    
+    <div id="scatter-story"></div>
 </body>
 </html>
